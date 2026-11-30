@@ -8,5 +8,137 @@
     "crumbs": [
       "Welcome"
     ]
+  },
+  {
+    "objectID": "physics/intro-to-science.html",
+    "href": "physics/intro-to-science.html",
+    "title": "1  Introduction to Science",
+    "section": "",
+    "text": "1.1 What is science?\nScience is the study of the physical and natural world by gathering information.\nTo think and work like a scientist, you need to use the same skills that they do. Part of this class is teaching you how to think and work like a scientist.\nScientists use the skills of observing, inferring, and predicting to learn about the natural world. We’re going to talk about each of those in more detail.",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Science</span>"
+    ]
+  },
+  {
+    "objectID": "physics/intro-to-science.html#what-is-science",
+    "href": "physics/intro-to-science.html#what-is-science",
+    "title": "1  Introduction to Science",
+    "section": "",
+    "text": "1.1.1 Observation\nAn observation is obtaining information through your senses. There are two different types of observations:\n\nQuantitative: observations that have a number attached.\nQualitative or Categorical: which do not have a number attached. They often describe objects or events using adjectives such as red or cold.\n\nThe confusing part is that if you are counting qualitative data, it is still qualitative data. For example, “There are 5 blonde heads in this class.” is a qualitative observation.\n[Insert MyOpenMath: Type of Observation Question Here]\n\n\n1.1.2 Inferrence\nAn inference is a conclusion based on reasoning from what you have already observed.\nEveryday, people make inferences that may or may not be true. For example, if your teacher gave lots of surprise quizzes and came into class one day holding a stack of paper, you may infer that those pages had a quiz printed on them. However, it could just as easily be something else printed on those pages or nothing at all.\n\n\n1.1.3 Prediction",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Science</span>"
+    ]
+  },
+  {
+    "objectID": "physics/intro-to-science.html#key-terms",
+    "href": "physics/intro-to-science.html#key-terms",
+    "title": "1  Introduction to Science",
+    "section": "1.2 Key Terms",
+    "text": "1.2 Key Terms\n\nObservation\n\nobtaining information through your senses.",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Science</span>"
+    ]
+  },
+  {
+    "objectID": "physics/intro-to-physical-science.html",
+    "href": "physics/intro-to-physical-science.html",
+    "title": "2  Introduction to Physical Science",
+    "section": "",
+    "text": "2.1 Areas of Physical Science\nPhysical science is the study of matter, energy, the changes they undergo, and how we interact with it all.\nThere are five main areas of Physical Science:",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Physical Science</span>"
+    ]
+  },
+  {
+    "objectID": "physics/intro-to-physical-science.html#areas-of-physical-science",
+    "href": "physics/intro-to-physical-science.html#areas-of-physical-science",
+    "title": "2  Introduction to Physical Science",
+    "section": "",
+    "text": "Chemistry is the study of the properties of matter and how matter changes. This is typically done on the micro-scale.\nPhysics is the study of matter and energy and how they interact.\nEngineering is the branch of science and technology concerned with the design, building, and use of engines, machines, and structures.\nEarth science are the branches of science concerned with what the Earth is made of and the natural cycles that the Earth undergoes.\nAstronomy is the study of space and objects outside of Earth.",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Physical Science</span>"
+    ]
+  },
+  {
+    "objectID": "physics/intro-to-physical-science.html#key-terms",
+    "href": "physics/intro-to-physical-science.html#key-terms",
+    "title": "2  Introduction to Physical Science",
+    "section": "2.2 Key Terms",
+    "text": "2.2 Key Terms\n\nChemistry\n\nthe study of the properties of matter and how matter changes.\n\nPhysics\n\nthe study of matter and energy and how they interact.\n\nEngineering\n\nthe branch of science and technology concerned with the design, building, and use of machines and structures.\n\nAstronomy\n\nthe study of space and objects outside of Earth.",
+    "crumbs": [
+      "Physics",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Physical Science</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html",
+    "href": "glossary.html",
+    "title": "Appendix A — Glossary",
+    "section": "",
+    "text": "A",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#a",
+    "href": "glossary.html#a",
+    "title": "Appendix A — Glossary",
+    "section": "",
+    "text": "Astronomy\n\nthe study of space and objects outside of Earth. (See intro-to-physical-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#c",
+    "href": "glossary.html#c",
+    "title": "Appendix A — Glossary",
+    "section": "C",
+    "text": "C\n\nChemistry\n\nthe study of the properties of matter and how matter changes. (See intro-to-physical-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#e",
+    "href": "glossary.html#e",
+    "title": "Appendix A — Glossary",
+    "section": "E",
+    "text": "E\n\nEngineering\n\nthe branch of science and technology concerned with the design, building, and use of machines and structures. (See intro-to-physical-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#o",
+    "href": "glossary.html#o",
+    "title": "Appendix A — Glossary",
+    "section": "O",
+    "text": "O\n\nObservation\n\nobtaining information through your senses. (See intro-to-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#p",
+    "href": "glossary.html#p",
+    "title": "Appendix A — Glossary",
+    "section": "P",
+    "text": "P\n\nPhysics\n\nthe study of matter and energy and how they interact. (See intro-to-physical-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
   }
 ]
