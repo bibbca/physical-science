@@ -28,6 +28,9 @@ title: "Glossary"
 **Observation**
 : obtaining information through your senses. *(See [intro-to-science](physics/intro-to-science.qmd).)*
 
+**Organic Chemistry**
+: The area of chemistry that is concerned with carbon based molecules. *(See [organic-chemistry](chemistry/organic-chemistry.qmd).)*
+
 ## P {.unnumbered}
 
 **Physics**
