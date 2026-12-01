@@ -18,6 +18,9 @@ book:
       chapters:
         - physics/intro-to-science.qmd
         - physics/intro-to-physical-science.qmd
+    - part: "Chemistry"
+      chapters:
+        - chemistry/organic-chemistry.qmd
   appendices:
     - glossary.qmd
 
