@@ -25,18 +25,18 @@
     "href": "physics/intro-to-science.html#what-is-science",
     "title": "1  Introduction to Science",
     "section": "",
-    "text": "1.1.1 Observation\nAn observation is obtaining information through your senses. There are two different types of observations:\n\nQuantitative: observations that have a number attached.\nQualitative or Categorical: which do not have a number attached. They often describe objects or events using adjectives such as red or cold.\n\nThe confusing part is that if you are counting qualitative data, it is still qualitative data. For example, “There are 5 blonde heads in this class.” is a qualitative observation.\n[Insert MyOpenMath: Type of Observation Question Here]\n\n\n1.1.2 Inferrence\nAn inference is a conclusion based on reasoning from what you have already observed.\nEveryday, people make inferences that may or may not be true. For example, if your teacher gave lots of surprise quizzes and came into class one day holding a stack of paper, you may infer that those pages had a quiz printed on them. However, it could just as easily be something else printed on those pages or nothing at all.\n\n\n1.1.3 Prediction",
+    "text": "1.1.1 Observation\nAn observation is obtaining information through your senses. There are two different types of observations:\n\nQuantitative: observations that have a number attached.\nQualitative or Categorical: which do not have a number attached. They often describe objects or events using adjectives such as red or cold.\n\nThe confusing part is that if you are counting qualitative data, it is still qualitative data. For example, “There are 5 blonde heads in this class.” is a qualitative observation.\n[Insert MyOpenMath: Type of Observation Question Here]\n\n\n1.1.2 Inferrence\nAn inference is a conclusion based on reasoning from what you have already observed.\nEveryday, people make inferences that may or may not be true. For example, if your teacher gave lots of surprise quizzes and came into class one day holding a stack of paper, you may infer that those pages had a quiz printed on them. However, it could just as easily be something else printed on those pages or nothing at all.\n\n\n1.1.3 Prediction\nA prediction is a guess at what will happen in the future based on what you already know.\n\n\n1.1.4 Key Terms\n\nObservation\n\nobtaining information through your senses.\n\nQuantitative Observations\n\nnumerical observations that are gathered through your senses.\n\nQualitative Observations\n\nobservations that use adjectives to group or sort information.\n\nCategorical Observations\n\nobservations that use adjectives to group or sort information.\n\nPrediction\n\na guess about the future.",
     "crumbs": [
       "Physics",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Science</span>"
     ]
   },
   {
-    "objectID": "physics/intro-to-science.html#key-terms",
-    "href": "physics/intro-to-science.html#key-terms",
+    "objectID": "physics/intro-to-science.html#scientific-method",
+    "href": "physics/intro-to-science.html#scientific-method",
     "title": "1  Introduction to Science",
-    "section": "1.2 Key Terms",
-    "text": "1.2 Key Terms\n\nObservation\n\nobtaining information through your senses.",
+    "section": "1.2 Scientific Method",
+    "text": "1.2 Scientific Method\n[Insert Diagram of Scientific Method]\n\n1.2.1 Scientific Law\n\n\n1.2.2 Scientific Theory\n\n\n\n\n\n\nNote\n\n\n\nYou Try:",
     "crumbs": [
       "Physics",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Science</span>"
@@ -102,7 +102,7 @@
     "href": "glossary.html#c",
     "title": "Appendix A — Glossary",
     "section": "C",
-    "text": "C\n\nChemistry\n\nthe study of the properties of matter and how matter changes. (See intro-to-physical-science.)",
+    "text": "C\n\nCategorical Observations\n\nobservations that use adjectives to group or sort information. (See intro-to-science.)\n\nChemistry\n\nthe study of the properties of matter and how matter changes. (See intro-to-physical-science.)",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
@@ -124,7 +124,7 @@
     "href": "glossary.html#o",
     "title": "Appendix A — Glossary",
     "section": "O",
-    "text": "O\n\nObservation\n\nobtaining information through your senses. (See intro-to-science.)",
+    "text": "O\n\nObservation\n\nobtaining information through your senses. (See intro-to-science.)\n\nOrganic Chemistry\n\nThe area of chemistry that is concerned with carbon based molecules. (See organic-chemistry.)",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
@@ -135,7 +135,18 @@
     "href": "glossary.html#p",
     "title": "Appendix A — Glossary",
     "section": "P",
-    "text": "P\n\nPhysics\n\nthe study of matter and energy and how they interact. (See intro-to-physical-science.)",
+    "text": "P\n\nPhysics\n\nthe study of matter and energy and how they interact. (See intro-to-physical-science.)\n\nPrediction\n\na guess about the future. (See intro-to-science.)",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#q",
+    "href": "glossary.html#q",
+    "title": "Appendix A — Glossary",
+    "section": "Q",
+    "text": "Q\n\nQualitative Observations\n\nobservations that use adjectives to group or sort information. (See intro-to-science.)\n\nQuantitative Observations\n\nnumerical observations that are gathered through your senses. (See intro-to-science.)",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Glossary</span>"
