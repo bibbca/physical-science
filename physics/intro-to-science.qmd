@@ -28,8 +28,45 @@ Everyday, people make inferences that may or may not be true. For example, if yo
 
 ### Prediction
 
+A **prediction** is a guess at what will happen in the future based on what you already know.
 
-## Key Terms
+### Key Terms
 
 **Observation**
 : obtaining information through your senses.
+
+**Quantitative Observations**
+: numerical observations that are gathered through your senses.
+
+**Qualitative Observations**
+: observations that use adjectives to group or sort information.
+
+**Categorical Observations**
+: observations that use adjectives to group or sort information.
+
+**Prediction**
+: a guess about the future.
+
+## Scientific Method
+
+[Insert Diagram of Scientific Method]
+
+### Scientific Law
+
+### Scientific Theory
+
+:::: {.callout-note}
+::: {.content-visible when-format="html"}
+
+You Try:
+
+<iframe src="https://www.myopenmath.com/embedq2.php?id=728748"
+        width="100%" height="450" style="border:0"
+        title="MyOpenMath practice question: density"></iframe>
+:::
+
+::: {.content-visible when-format="pdf"}
+*Practice this skill online at <https://www.myopenmath.com/embedq2.php?id=728748>.*
+:::
+::::
+

@@ -12,6 +12,9 @@ title: "Glossary"
 
 ## C {.unnumbered}
 
+**Categorical Observations**
+: observations that use adjectives to group or sort information. *(See [intro-to-science](physics/intro-to-science.qmd).)*
+
 **Chemistry**
 : the study of the properties of matter and how matter changes. *(See [intro-to-physical-science](physics/intro-to-physical-science.qmd).)*
 
@@ -29,3 +32,14 @@ title: "Glossary"
 
 **Physics**
 : the study of matter and energy and how they interact. *(See [intro-to-physical-science](physics/intro-to-physical-science.qmd).)*
+
+**Prediction**
+: a guess about the future. *(See [intro-to-science](physics/intro-to-science.qmd).)*
+
+## Q {.unnumbered}
+
+**Qualitative Observations**
+: observations that use adjectives to group or sort information. *(See [intro-to-science](physics/intro-to-science.qmd).)*
+
+**Quantitative Observations**
+: numerical observations that are gathered through your senses. *(See [intro-to-science](physics/intro-to-science.qmd).)*
